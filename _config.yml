@@ -1,9 +1,9 @@
 # Site
 title: Nastasia Klevak
-bio: "computational cognitive neuroscientist and 4th-year PhD candidate at Stanford. I use behavioral experiments, neural data analyses, machine learning, and computational models to understand how cognitive effort and fatigue shape learning."
+bio: "computational cognitive neuroscientist and 4th-year PhD candidate at Stanford. I model how cognitive states during effort and fatigue change over time, using fMRI, behavioral experiments, and machine learning, with a background in computer science and software engineering."
 description: "Nastasia Klevak: Stanford PhD candidate in Psychology (Cognitive Neuroscience) studying cognitive fatigue, effort, and learning with fMRI and computational modeling. Interested in brain-computer interfaces."
 # CV: drop your PDF at this path and the CV buttons appear automatically
-cv: /assets/Klevak_CV_2026-10-26c.pdf
+cv: /assets/Klevak_CV_2026-12-26.pdf
 reading_time: true
 words_per_minute: 200
 logo: "assets/img/headshot_4-optimized.png"
