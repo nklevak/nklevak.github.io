@@ -15,7 +15,7 @@ permalink: /projects/
   </summary>
   <div class="project-body">
   <p>I designed and built online experiments that investigate how self-paced rest decisions (a potential proxy for cognitive fatigue), task switching, and performance in an effortful task interact. Using a combination of mixed effects modeling, machine learning, and time-varying hidden Markov modeling, I'm developing computational models of how task switching interacts with latent cognitive states.</p>
-  <p class="project-result"><strong>Key findings:</strong> People's self-paced rest decisions are stable but do little to aid recovery (CCN 2026, extended <a href="{{ site.url }}/assets/papers/479_Self_paced_rest_decisions_.pdf" target="_blank" rel="noopener noreferrer">abstract</a>). Results also suggest that switching tasks while performing poorly may benefit later performance (CCN 2025, extended <a href="https://2025.ccneuro.org/abstract_pdf/Klevak_2025_The_effect_task_switching_cognitive_fatigue.pdf" target="_blank" rel="noopener noreferrer">abstract</a>). First-author paper in prep: <em>Task-Switching Resets Latent Performance States During Cognitive Effort.</em></p>
+  <p><strong>Key findings:</strong> People's self-paced rest decisions are stable but do little to aid recovery (CCN 2026, extended <a href="{{ site.url }}/assets/papers/479_Self_paced_rest_decisions_.pdf" target="_blank" rel="noopener noreferrer">abstract</a>). Results also suggest that switching tasks while performing poorly may benefit later performance (CCN 2025, extended <a href="https://2025.ccneuro.org/abstract_pdf/Klevak_2025_The_effect_task_switching_cognitive_fatigue.pdf" target="_blank" rel="noopener noreferrer">abstract</a>). First-author paper in prep: <em>Task-Switching Resets Latent Performance States During Cognitive Effort.</em></p>
   </div>
 </details>
 
@@ -45,8 +45,7 @@ permalink: /projects/
     <p class="project-meta">Co-creator &middot; Stanford Biodesign for Digital Health &middot; Fall 2026&ndash;present</p>
   </summary>
   <div class="project-body">
-  <p>I'm co-developing Maple, a community-based solution supporting new mothers experiencing postpartum anxiety and depression.</p>
-  <p class="project-result"><strong>Recognition:</strong> Selected for Stanford Biodesign NEXT and awarded $1,000 in extension funding to continue advancing the project.</p>
+  <p>I'm co-developing Maple, a community-based solution supporting new mothers experiencing postpartum anxiety and depression. In December 2026, we were selected for Stanford Biodesign NEXT and awarded $1,000 in extension funding to continue advancing the project.</p>
   </div>
 </details>
 
