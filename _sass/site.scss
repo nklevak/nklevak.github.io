@@ -583,3 +583,53 @@ strong, b { font-weight: $weight-bold; }
   line-height: 1.45;
   li { margin-bottom: 0.5em; }
 }
+// ---- Phones: plain white page, no background shapes, blob, or floating panel ----
+@media only screen and (max-width: 40em) {
+  html, body {
+    background: $white !important;          // overrides the background image set in head.html
+    background-image: none !important;
+  }
+  .header,
+  body.panel-page .header {
+    display: block !important;
+    height: auto;
+    min-height: 100vh;
+    padding: 0;
+    overflow: visible;
+  }
+  // homepage blob and text-page panel become the plain page itself
+  .header .container,
+  body.panel-page .wrapper {
+    position: static;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    padding: 1.75em 1.4em 2.5em;
+    border-radius: 0 !important;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+    animation: none !important;
+    transform: none !important;
+  }
+  body.panel-page .wrapper .content { max-width: none; }
+  html, body { overflow-x: hidden; }
+  details.project-card { padding-left: 0; padding-right: 0; }
+  details.project-card > summary { padding-right: 1.6em; }
+  details.project-card > summary::after { right: 0; }
+  // nav: sticks to the top on a white strip with a thin divider
+  .site-nav-bar {
+    position: sticky;
+    top: 0;
+    background: $white;
+    border-bottom: 1px solid rgba($purple, 0.12);
+    padding: 0.7rem 0.75rem 0.55rem;
+    pointer-events: auto;
+  }
+  .page-nav { gap: 0.25rem 1.1rem; font-size: 0.98rem; }
+  // the white highlighter would vanish on white, so use a light blue one
+  .sidebar-link::after { background: rgba($purple, 0.14); }
+  // keep page changes simple on phones (no blob squish)
+  ::view-transition-image-pair(panel) { animation: none; }
+}
