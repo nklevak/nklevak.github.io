@@ -1,0 +1,361 @@
+%% Nastasia Klevak — Curriculum Vitae
+%% Theme: engineeringclassic  |  Font: Raleway  |  Left-aligned header
+%%
+%% Compile with:  pdflatex nastasia_klevak_cv_engineeringclassic.tex  (run twice)
+%% Required packages (all standard in TeX Live / MiKTeX):
+%%   raleway, fontawesome5, geometry, fancyhdr, lastpage,
+%%   xcolor, hyperref, enumitem, microtype, calc
+
+\documentclass[10pt, letterpaper]{article}
+
+% ──────────────────────────────────────────────────────────────────────
+%  Packages
+% ──────────────────────────────────────────────────────────────────────
+\usepackage[top=0.7in, bottom=0.7in, left=0.7in, right=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[default]{raleway}        % Raleway as default body/display font
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{calc}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+% hyperref last
+\usepackage[colorlinks=true, pdfborder={0 0 0}]{hyperref}
+
+% ──────────────────────────────────────────────────────────────────────
+%  Colors
+% ──────────────────────────────────────────────────────────────────────
+\definecolor{mainblue}{RGB}{0,79,144}
+\definecolor{notegray}{RGB}{128,128,128}
+\hypersetup{urlcolor=mainblue, linkcolor=mainblue, citecolor=mainblue}
+
+% ──────────────────────────────────────────────────────────────────────
+%  Global settings
+% ──────────────────────────────────────────────────────────────────────
+\setlength{\parindent}{0pt}
+
+% ──────────────────────────────────────────────────────────────────────
+%  Page style  (top-note in header, name+page in footer)
+% ──────────────────────────────────────────────────────────────────────
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% top_note template: '*LAST_UPDATED CURRENT_DATE*'
+\fancyhead[R]{\small\color{notegray}\textit{Last updated December 2026}}
+% footer template: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+\fancyfoot[C]{\small\color{notegray}\textit{Nastasia Klevak -- \thepage/\pageref{LastPage}}}
+
+% ──────────────────────────────────────────────────────────────────────
+%  Layout constants  (mirrors YAML entries block)
+% ──────────────────────────────────────────────────────────────────────
+\newlength{\datecolw}
+\setlength{\datecolw}{4.15cm}                           % date_and_location_width
+\newlength{\maincolw}
+\setlength{\maincolw}{\textwidth-\datecolw-0.1cm}       % space_between_columns: 0.1cm
+
+% ──────────────────────────────────────────────────────────────────────
+%  Custom commands
+% ──────────────────────────────────────────────────────────────────────
+
+%% Section heading: color title + full-width rule on the line below
+%% (type: with_full_line, not bold per design spec)
+\newcommand{\cvsection}[1]{%
+  \vspace{0.1cm}%
+  \noindent{\Large\color{mainblue}#1}\par%
+  \vspace{0.5pt}%
+  {\color{mainblue}\rule{\textwidth}{0.5pt}}%
+  \par\vspace{0.3cm}%
+}
+
+%% Two-column entry row
+%%   #1 = main content  (location is embedded here per engineeringclassic template)
+%%   #2 = date only     (right-aligned)
+\newcommand{\entryrow}[2]{%
+  \noindent%
+  \begin{minipage}[t]{\maincolw}#1\end{minipage}%
+  \hspace{0.1cm}%
+  \begin{minipage}[t]{\datecolw}\raggedleft\small #2\end{minipage}%
+  \par%
+}
+
+%% Bullet highlights
+\newlist{bullets}{itemize}{1}
+\setlist[bullets]{%
+  label=\textbullet,
+  leftmargin=1em,
+  itemsep=0.08cm,
+  topsep=0.06cm,
+  parsep=0pt,
+  partopsep=0pt,
+}
+
+%% Vertical gap between entries
+\newcommand{\entrysep}{\vspace{1em}}
+
+% ══════════════════════════════════════════════════════════════════════
+\begin{document}
+% ══════════════════════════════════════════════════════════════════════
+
+% ─── HEADER  (left-aligned per design spec) ───────────────────────────
+\noindent{\fontsize{30pt}{36pt}\selectfont\color{mainblue}Nastasia Klevak}
+\\[0.18cm]
+\noindent{\small
+  Computational cognitive neuroscientist using behavioral experiments,
+  neural data analyses, machine learning, and computational models to understand how cognitive effort and fatigue shape learning.
+}
+\\[0.45cm]
+\noindent{\color{mainblue}
+  \faEnvelope\enspace\href{mailto:nklevak@stanford.edu}{nklevak@stanford.edu}
+  \quad
+  \faGlobe\enspace\href{https://www.nastasiaklevak.com}{nastasiaklevak.com}
+  \quad
+  \faLinkedinIn\enspace\href{https://www.linkedin.com/in/nastasia-klevak}{nastasia-klevak}
+  \quad
+  \faGithub\enspace\href{https://github.com/nklevak}{nklevak}
+  \quad
+  \faGraduationCap\enspace\href{https://scholar.google.com/citations?user=5Y8AtdgAAAAJ}{Google Scholar}
+}
+\\[0.2cm]
+
+% ─── EDUCATION ────────────────────────────────────────────────────────
+%% Template: **INSTITUTION**, DEGREE_WITH_AREA -- LOCATION  |  DATE
+\cvsection{Education}
+
+\entryrow{%
+  \textbf{Stanford University},
+  PhD in Psychology (Cognitive Neuroscience) -- Stanford CA, USA%
+}{%
+  Sept 2023 -- present%
+}
+\begin{bullets}
+  \item Mind, Brain, Computation and Technology Fellow
+\end{bullets}
+\entrysep
+
+\entryrow{%
+  \textbf{Princeton University},
+  BSE in Computer Science -- Princeton NJ, USA%
+}{%
+  Sept 2018 -- May 2022%
+}
+\begin{bullets}
+  \item Overall GPA: 3.7/4.0 (Departmental GPA: 3.9/4.0)
+  \item Certificates in Cognitive Science and Linguistics
+  \item Graduated Cum Laude and with Honors
+\end{bullets}
+\entrysep
+
+% ─── EXPERIENCE ───────────────────────────────────────────────────────
+%% Template: **POSITION**, COMPANY -- LOCATION  |  DATE
+\cvsection{Experience}
+
+\entryrow{%
+  \textbf{PhD Candidate and Graduate Researcher},
+  Stanford University -- Stanford CA, USA%
+}{%
+  Sept 2023 -- present%
+}
+\begin{bullets}
+  \item Design behavioral experiments and develop computational models (mixed-effects
+        models, machine learning, time-varying hidden Markov models) to understand how
+        cognitive effort and fatigue dynamically influence learning
+  \item Apply hyperalignment to a dense-sampling fMRI dataset (46 participants, many
+        sessions) to identify neural signatures of practice effects across cognitive
+        control tasks
+  \item Design and conduct a series of behavioral studies examining how AI
+        assistance shapes learning outcomes and metacognitive judgments
+\end{bullets}
+\entrysep
+
+\entryrow{%
+  \textbf{Co-creator, Maple},
+  Stanford Biodesign for Digital Health -- Stanford CA, USA%
+}{%
+  Fall 2026 -- present%
+}
+\begin{bullets}
+  \item Co-developing a community-based solution supporting new mothers experiencing
+        postpartum anxiety and depression
+  \item Selected for Stanford Biodesign NEXT and awarded \$1,000 in extension
+        funding to continue advancing the project
+\end{bullets}
+\entrysep
+
+\entryrow{%
+  \textbf{Full-time Research Assistant and Lab Manager},
+  Princeton Neuroscience Institute -- Princeton NJ, USA%
+}{%
+  Aug 2022 -- Aug 2023%
+}
+\begin{bullets}
+  \item Built supervised learning models to classify cognitive states from
+        high-dimensional orbitofrontal cortex fMRI data
+  \item Managed data collection for neuroimaging
+        experiments
+\end{bullets}
+\entrysep
+
+\entryrow{%
+  \textbf{Software Engineer Intern},
+  Meta, FAIR Labs -- Seattle WA, USA%
+}{%
+  May 2021 -- Aug 2021%
+}
+\begin{bullets}
+  \item Worked on an end-to-end video processing pipeline using Python to identify
+        and optimize computational bottlenecks
+  \item Improved video processing speed by 10$\times$ through algorithm optimization
+        and efficient data processing
+\end{bullets}
+\entrysep
+
+\entryrow{%
+  \textbf{Software Engineer Intern},
+  Meta -- Boston MA, USA%
+}{%
+  May 2020 -- Aug 2020%
+}
+\begin{bullets}
+  \item Developed and enhanced live location sharing features on Facebook web
+        within the Location Products team
+  \item Utilized React, PHP, Reason, CSS, HTML, JS, and Hack for web development
+\end{bullets}
+\entrysep
+
+% ─── PUBLICATIONS ─────────────────────────────────────────────────────
+\cvsection{Publications}
+
+\entryrow{%
+  \textbf{Task-Switching Resets Latent Performance States During Cognitive Effort}%
+}{%
+  In preparation%
+}
+\vspace{0.12cm}
+\noindent\textbf{Nastasia Klevak}, Joshua W.\ Buckholtz, Russell A.\ Poldrack
+\entrysep
+
+\entryrow{%
+  \textbf{Estimating the replicability of psychology experiments after an initial
+  failure to replicate}%
+}{%
+  Aug 2025%
+}
+\vspace{0.12cm}
+
+\noindent Veronica Boyce, Ben Prystawski, \ldots\
+\textbf{Nastasia Klevak}, \ldots\ Michael C.\ Frank\\[4pt]
+\href{https://doi.org/10.1525/collabra.125685}%
+     {\small\texttt{https://doi.org/10.1525/collabra.125685}}
+\entrysep
+
+% ─── CONFERENCE PRESENTATIONS AND EXTENDED ABSTRACTS ─────────────────
+\cvsection{Conference Presentations and Extended Abstracts}
+
+\entryrow{%
+  \textbf{Self-paced rest decisions: stable but ineffective for recovery}\\
+  \small\textit{Extended abstract and poster, CCN 2026 (selected as a spotlight)}%
+}{%
+  Aug 2026%
+}
+\vspace{0.12cm}
+\noindent\textbf{Nastasia Klevak}, Joshua W.\ Buckholtz, Russell A.\ Poldrack\\[4pt]
+\href{https://www.nastasiaklevak.com/assets/papers/479_Self_paced_rest_decisions_.pdf}%
+     {\small\texttt{Extended abstract (PDF)}}
+\entrysep
+
+\entryrow{%
+  \textbf{Toward a neural taxonomy of cognitive control: A dense-sampling study
+  of 46 individuals}\\
+  \small\textit{Poster, OHBM 2026}%
+}{%
+  June 2026%
+}
+\vspace{0.12cm}
+\noindent Patrick G.\ Bissett, \ldots\ \textbf{Nastasia Klevak},
+\ldots\ Russell A.\ Poldrack
+\entrysep
+
+\entryrow{%
+  \textbf{Atypical Event Segmentation in Schizotypy}\\
+  \small\textit{Poster, SOBP 2026}%
+}{%
+  June 2026%
+}
+\vspace{0.12cm}
+\noindent William N.\ Koller, \ldots\ \textbf{Nastasia Klevak}, \ldots\
+Kenneth A.\ Norman, Yael Niv
+\entrysep
+
+\entryrow{%
+  \textbf{The effect of task switching on cognitive fatigue}\\
+  \small\textit{Extended abstract and poster, CCN 2025}%
+}{%
+  Aug 2025%
+}
+\vspace{0.12cm}
+\noindent\textbf{Nastasia Klevak}, Joshua W.\ Buckholtz, Russell A.\ Poldrack\\[4pt]
+\href{https://2025.ccneuro.org/abstract_pdf/Klevak_2025_The_effect_task_switching_cognitive_fatigue.pdf}%
+     {\small\texttt{Extended abstract (PDF)}}
+\entrysep
+
+\entryrow{%
+  \textbf{The best advice you can give}\\
+  \small\textit{Contributed talk, CCN 2022 (presented by Sevan Harootonian)}%
+}{%
+  Aug 2022%
+}
+\vspace{0.12cm}
+\noindent Sevan Harootonian, Mark Ho, \textbf{Nastasia Klevak}, Yael Niv
+\entrysep
+
+% ─── TEACHING ──────────────────────────────────────────────────────────
+\cvsection{Teaching}
+
+\entryrow{%
+  \textbf{Head Teaching Assistant},
+  Introduction to Statistics: Precalculus (Psych 10/Stats 60) --
+  Stanford University%
+}{%
+  Fall 2026%
+}
+\begin{bullets}
+  \item Lead a 13-person teaching team for a 150-student course
+\end{bullets}
+\entrysep
+
+\entryrow{%
+  \textbf{Teaching Assistant},
+  Cognitive Neuroscience -- Stanford University%
+}{%
+  Spring 2025 \& Spring 2026%
+}
+\entrysep
+
+\entryrow{%
+  \textbf{Teaching Assistant},
+  Introduction to Statistics: Precalculus (Psych 10/Stats 60) --
+  Stanford University%
+}{%
+  Fall 2024 \& Fall 2025%
+}
+\entrysep
+
+% ─── SKILLS ────────────────────────────────────────────────────────────
+\cvsection{Skills}
+
+\noindent\textbf{Programming:} Python (NumPy, scikit-learn, PyTorch, TensorFlow), R (tidyverse, LaMa), Git, Java, C, Web development (React, HTML, CSS, JS)
+
+\vspace{0.3em}
+\noindent\textbf{Research:} fMRI analysis (hyperalignment, multi-session/dense-sampling
+data; fMRIPrep, nilearn, fmralign), supervised classification of neural data,
+machine learning, computational modeling (Bayesian, hidden Markov, and mixed-effects
+models), fMRI and online behavioral experiment design
+
+\vspace{0.3em}
+\noindent\textbf{Languages:} English (Native), Russian (Fluent)
+
+\end{document}

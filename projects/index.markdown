@@ -39,6 +39,17 @@ permalink: /projects/
   </div>
 </details>
 
+<details class="project-card">
+  <summary>
+    <h4>Maple: support for new mothers with postpartum anxiety and depression</h4>
+    <p class="project-meta">Co-creator &middot; Stanford Biodesign for Digital Health &middot; Fall 2026&ndash;present</p>
+  </summary>
+  <div class="project-body">
+  <p>I'm co-developing Maple, a community-based solution supporting new mothers experiencing postpartum anxiety and depression.</p>
+  <p class="project-result"><strong>Recognition:</strong> Selected for Stanford Biodesign NEXT and awarded $1,000 in extension funding to continue advancing the project.</p>
+  </div>
+</details>
+
 <h3>Previous work</h3>
 
 <details class="project-card">

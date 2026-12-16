@@ -94,4 +94,5 @@ exclude:
     Rakefile,
     _posts/2024-02-11-welcome-to-jekyll.markdown,
     _posts/2024-02-11-readability-feature-post.markdown,
+    cv_source,
   ]

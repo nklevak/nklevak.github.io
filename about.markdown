@@ -12,7 +12,7 @@ My name is Nastasia and I study how a person's cognitive state changes over time
 Previously, I received a B.S.E. degree in Computer Science from Princeton University, with certificates in Cognitive Science and Linguistics. I worked in the [Niv Lab](https://nivlab.princeton.edu/) as a lab manager and research assistant. I also spent two summers interning at Meta (first on a Facebook team then at FAIR labs).
 
 <br>
-Outside of the lab, I care about education and mental health. I also speak Russian fluently, and I like to read, write short stories, and run (slowly)!
+Outside of the lab, I care about education and mental health. Through Stanford Biodesign for Digital Health, I'm co-creating Maple, a community-based solution supporting new mothers experiencing postpartum anxiety and depression. I also speak Russian fluently, and I like to read, write short stories, and run (slowly)!
 
 <div class="highlights" markdown="0">
   <h3>Recent highlights</h3>
